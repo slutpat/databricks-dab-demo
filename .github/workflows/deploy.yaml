@@ -15,7 +15,10 @@ jobs:
   validate:
     name: Validate DAB
     runs-on: ubuntu-latest
-
+    environment: ENV_DAY19
+    env:
+     DATABRICKS_HOST: ${{ secrets.DATABRICKS_HOST }}
+     DATABRICKS_TOKEN: ${{ secrets.DATABRICKS_TOCKEN }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
